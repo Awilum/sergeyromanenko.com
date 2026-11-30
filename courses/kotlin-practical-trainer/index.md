@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A practical Kotlin trainer built from a wide range of programming tasks — classic exercises and interview problems — covering variables, data types, control structures, loops, functions and algorithms.
 
-Paid — 29 lessons — 257 enrollments — 2 reviews
+Paid — 29 lessons — 258 enrollments — 2 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/187934/)
 
@@ -35,7 +35,7 @@ Russian
 - **Level:** Intermediate
 - **Language:** Russian
 - **Lessons:** 29
-- **Enrollments:** 257
+- **Enrollments:** 258
 
 ## About this course
 
@@ -91,7 +91,7 @@ Basic computer science and mathematics, plus a basic working knowledge of Kotlin
 - **What language is “Practical Kotlin Programming Trainer” taught in?:** “Practical Kotlin Programming Trainer” is taught in Russian. This page describes it in English; the lessons themselves are in Russian.
 - **How much content is in “Practical Kotlin Programming Trainer”?:** “Practical Kotlin Programming Trainer” contains 29 lessons in 13 modules. It is self-paced, so you study on your own schedule.
 - **Who created “Practical Kotlin Programming Trainer”?:** “Practical Kotlin Programming Trainer” was created by Sergey Romanenko. It is published on Stepik.
-- **Does “Practical Kotlin Programming Trainer” give a certificate?:** Yes. Stepik has issued 12 certificates to learners who completed “Practical Kotlin Programming Trainer”.
+- **Does “Practical Kotlin Programming Trainer” give a certificate?:** Yes. Stepik has issued 13 certificates to learners who completed “Practical Kotlin Programming Trainer”.
 - **How many learners have reviewed “Practical Kotlin Programming Trainer”?:** “Practical Kotlin Programming Trainer” has 2 reviews on Stepik, with an average rating of 5.0 out of 5.
 - **How do I enroll in “Practical Kotlin Programming Trainer”?:** Enrollment and payment for “Practical Kotlin Programming Trainer” happen on Stepik: open https://stepik.org/a/187934/ and start there.
 
@@ -103,9 +103,9 @@ Course facts
 - **Language:** Russian
 - **Lessons:** 29
 - **Modules:** 13
-- **Enrollments:** 257
+- **Enrollments:** 258
 - **Reviews:** 2
-- **Certificates issued:** 12
+- **Certificates issued:** 13
 - **Author:** Sergey Romanenko
 - **Rating:** 5.0 / 5
 
@@ -113,7 +113,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-Practical Kotlin Programming Trainer is an intermediate Kotlin course, published on Stepik by Sergey Romanenko, taught in Russian, 29 lessons, 257 enrollments, rated 5.0 out of 5 across 2 reviews and a paid course.
+Practical Kotlin Programming Trainer is an intermediate Kotlin course, published on Stepik by Sergey Romanenko, taught in Russian, 29 lessons, 258 enrollments, rated 5.0 out of 5 across 2 reviews and a paid course.
 
 Next
 

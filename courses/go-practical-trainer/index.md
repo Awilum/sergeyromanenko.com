@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A practical Go trainer built from a wide range of programming tasks — classic exercises and interview problems — covering variables, data types, control structures, loops, functions and algorithms in Go.
 
-Paid — 33 lessons — 773 enrollments — 14 reviews
+Paid — 33 lessons — 774 enrollments — 14 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/175966/)
 
@@ -35,7 +35,7 @@ Russian
 - **Level:** Intermediate
 - **Language:** Russian
 - **Lessons:** 33
-- **Enrollments:** 773
+- **Enrollments:** 774
 
 ## About this course
 
@@ -108,7 +108,7 @@ Course facts
 - **Language:** Russian
 - **Lessons:** 33
 - **Modules:** 18
-- **Enrollments:** 773
+- **Enrollments:** 774
 - **Reviews:** 14
 - **Certificates issued:** 47
 - **Author:** Sergey Romanenko
@@ -118,7 +118,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-Practical Go Programming Trainer is an intermediate Go course, published on Stepik by Sergey Romanenko, taught in Russian, 33 lessons, 773 enrollments, rated 4.7 out of 5 across 14 reviews and a paid course.
+Practical Go Programming Trainer is an intermediate Go course, published on Stepik by Sergey Romanenko, taught in Russian, 33 lessons, 774 enrollments, rated 4.7 out of 5 across 14 reviews and a paid course.
 
 Next
 
