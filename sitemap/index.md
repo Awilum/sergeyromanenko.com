@@ -15,11 +15,11 @@ robots: "index, follow"
 
 The complete structure of the site, shown as a tree of folders and pages. Every entry is a direct link, and the tree is generated from the same content the XML sitemap lists.
 
-101 internal pages
+102 internal pages
 
 31 external links
 
-Total: 132
+Total: 133
 
 How to use
 
@@ -119,6 +119,7 @@ For crawlers there is also the [XML sitemap](https://sergeyromanenko.com/sitemap
     - [People of Bangkok's Chinatown](https://sergeyromanenko.com/photography/people-of-bangkoks-chinatown/) — In 2025 I spent two months living in Bangkok and repeatedly explored Chinatown on foot - photographing street life, food culture, everyday characters, and the cats that appear to live comfortably among the neighborhood's activity. A personal travel journal of observation and return.
     - [People of Hoi An](https://sergeyromanenko.com/photography/people-of-hoi-an/) — A photographic study of people, rituals and everyday life in Hoi An.
     - [Photo Walk and Model Agencies](https://sergeyromanenko.com/photography/photo-walk-and-model-agencies/) — From 2016 through 2019, I organized creative photo shoots and founded and organized photo walks, bringing photographers and models together to create opportunities for practical experience, collaboration, and portfolio development - working directly with models on creative shoots and other photography projects, providing freelance photography coverage for Sigma Models' fashion shows and agency events, and working as a freelance model scout for Liberty Model Agency.
+    - [Photographic recognition](https://sergeyromanenko.com/photography/recognitions/) — The photographic recognition archive
   - [Publications](https://sergeyromanenko.com/publications/) — Books, zines and journals
     - [IT Books](https://sergeyromanenko.com/publications/it-books/) — Practical books about programming, data, markup languages and digital technologies.
       - [Markdown](https://sergeyromanenko.com/publications/it-books/markdown/) — A free beginner’s book on Markdown — the markup language behind most of what you read on the web, from headings and emphasis to tables and links.

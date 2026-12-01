@@ -21,7 +21,7 @@ exercises and practical programming trainers. What started as a single SQL cours
 developed into a broad educational project covering SQL, JavaScript, Python, Java, C#, Go,
 Kotlin, PHP and Markdown.
 
-Online education · 2023–present · Independent course author 26 published courses · 1,548 lessons · 74,601 enrollments · Snapshot: November 30, 2026
+Online education · 2023–present · Independent course author 26 published courses · 1,548 lessons · 74,635 enrollments · Snapshot: December 1, 2026
 
 02 · How it started
 
@@ -34,7 +34,7 @@ I gradually expanded the project, developing new courses, refining existing mate
 - **First published course:** SQL Introduction (English) · 2023
 - **Role:** Independent course author
 - **Format:** Text-based courses with practical assignments
-- **Today:** 26 published courses · snapshot November 30, 2026
+- **Today:** 26 published courses · snapshot December 1, 2026
 
 03 · The project today
 
@@ -42,7 +42,7 @@ I gradually expanded the project, developing new courses, refining existing mate
 
 Course enrollments across the whole catalog
 
-74,601
+74,635
 
 This is the number of enrollments reported by the profile, not a count of unique learners — someone enrolled in several courses is counted once per course.
 
@@ -50,13 +50,13 @@ This is the number of enrollments reported by the profile, not a count of unique
 - **Lessons:** 1,548
 - **Quizzes:** 3,418
 - **Programming tasks:** 4,550
-- **Certificates issued:** 7,125
-- **Followers:** 58,752
-- **Received reviews:** 1,403
-- **Reputation:** 3,045,281
+- **Certificates issued:** 7,134
+- **Followers:** 58,774
+- **Received reviews:** 1,405
+- **Reputation:** 3,046,885
 - **Average rating:** 4.86 / 5
 
-Source: [Stepik Stats profile](https://stepstat.ru/user/561566563) · Snapshot: November 30, 2026. Course and lesson counts include the whole catalog.
+Source: [Stepik Stats profile](https://stepstat.ru/user/561566563) · Snapshot: December 1, 2026. Course and lesson counts include the whole catalog.
 
 04 · Recognition
 
@@ -68,7 +68,7 @@ No. 25
 
 Stepik Stats author reputation ranking
 
-Ranked No. 25 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of November 30, 2026).
+Ranked No. 25 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of December 1, 2026).
 
 Stepik Awards 2023
 
@@ -134,7 +134,7 @@ A central part of the project is a family of programming trainers covering JavaS
 - Python [Practical Python Programming Trainer](https://sergeyromanenko.com/courses/python-practical-trainer/) 1,241 enrollments
 - Java [Practical Java Programming Trainer](https://sergeyromanenko.com/courses/java-practical-trainer/) 19,466 enrollments
 - C# [Practical C# Programming Trainer](https://sergeyromanenko.com/courses/csharp-practical-trainer/) 13,427 enrollments
-- Go [Practical Go Programming Trainer](https://sergeyromanenko.com/courses/go-practical-trainer/) 774 enrollments
+- Go [Practical Go Programming Trainer](https://sergeyromanenko.com/courses/go-practical-trainer/) 776 enrollments
 - Kotlin [Practical Kotlin Programming Trainer](https://sergeyromanenko.com/courses/kotlin-practical-trainer/) 258 enrollments
 - PHP [Practical PHP Code Reading Trainer](https://sergeyromanenko.com/courses/php-practical-trainer/) 238 enrollments
 - SQL [Practical SQL Programming Trainer](https://sergeyromanenko.com/courses/sql-practical-trainer/) 2,315 enrollments
