@@ -20,7 +20,7 @@ their professional goals in the rapidly evolving IT industry.
 
 Mentor · Solvery · 2022–2023 · Individualized mentoring · Web development, software engineering and career development
 
-02 · My Role as a Mentor
+My Role as a Mentor
 
 ## What I did at Solvery.
 
@@ -39,7 +39,7 @@ This mentoring experience strengthened my ability to inspire and guide people at
 - **Period:** 2022–2023
 - **Format:** Individual mentoring
 
-03 · Who I Helped
+Who I Helped
 
 ## How I Could Help
 
@@ -61,7 +61,7 @@ I could help mentees:
 - Choose a suitable direction for further development in IT.
 - Strengthen their technical foundations through individualized mentoring.
 
-04 · Technologies and Topics
+Technologies and Topics
 
 ## Areas of expertise.
 
@@ -124,15 +124,14 @@ discipline.
 - Career Planning
 - Career Relocation
 
-05 · Student Testimonials
+Student Testimonials
 
 ## What My Mentees Said
 
 Real reviews from my Solvery mentoring profile, reproduced in full with the original
 names.
 
-- 01
-  ### Bogdan
+- **Bogdan**
   > I want to become a frontend developer. Before joining Solvery, I had a basic understanding of the profession and had completed a couple of short courses to get a general idea of how everything worked.
   >
   > My main goal was to go from zero to an internship at a company or getting my first freelance projects.
@@ -166,8 +165,7 @@ names.
   > Sergey teaches me to do things properly from the beginning, so I don't waste time making mistakes that could have been avoided.
   >
   > Overall, it's great. I really like it.
-- 02
-  ### Irina
+- **Irina**
   > I needed a consultation on how to structure my learning process and assess my current level of knowledge as I worked toward becoming a web developer specializing in website layout.
   >
   > My knowledge turned out to be rather poor :)
@@ -177,8 +175,7 @@ names.
   > I really liked the format and the friendly attitude. The mentor was very tactful when assessing my rather modest knowledge. He gave me detailed and clear guidance on what I needed to study in more depth, shared lots of useful articles and resources, and even motivated me to continue learning.
   >
   > Thank you very much!))
-- 03
-  ### Tatyana
+- **Tatyana**
   > Very useful and informative session. I learned a lot and received many useful resources to explore.
   >
   > The conversation was focused, with no unnecessary information or bias, and was very professional.
@@ -186,11 +183,9 @@ names.
   > I would definitely come back if needed. Highly recommended!
   >
   > Thank you!
-- 04
-  ### Andrey
+- **Andrey**
   > The mentor's level of preparation and experience helped me fill gaps in my knowledge and improve my chances of getting a job.
-- 05
-  ### Alexander
+- **Alexander**
   > A pleasant conversation and lots of useful information!
 
 Closing

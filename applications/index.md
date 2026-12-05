@@ -26,15 +26,13 @@ These applications grew out of everyday problems I encountered on the road, in c
 
 Categories
 
-- 01 Text & Writing 12
-- 02 Code & Development 7
-- 03 Data & Formats 6
-- 04 Security & Cryptography 5
-- 05 Time, Travel & Calculations 7
-- 06 Images, QR & Media 3
-- 07 Games & Puzzles 12
-
-01
+- Text & Writing 12
+- Code & Development 7
+- Data & Formats 6
+- Security & Cryptography 5
+- Time, Travel & Calculations 7
+- Images, QR & Media 3
+- Games & Puzzles 12
 
 ## Text & Writing
 
@@ -103,8 +101,6 @@ Word counting, case conversion, cleanup, diffing, splitting, and Markdown editin
   Search and copy emoji from a set bundled with the page — no API call, no tracking, and the picker keeps working offline once the page has loaded.
   [Launch →](https://app.sergeyromanenko.com/emoji-picker/)
 
-02
-
 ## Code & Development
 
 Browser-based editors, interpreters, diagramming, SQL, and HTTP references.
@@ -147,8 +143,6 @@ Browser-based editors, interpreters, diagramming, SQL, and HTTP references.
   A searchable reference for every HTTP status code, with plain-English explanations, categories, and related-code links. Runs entirely in your browser.
   [Launch →](https://app.sergeyromanenko.com/http-status-codes/)
 
-03
-
 ## Data & Formats
 
 Formatters, validators, and converters for JSON, YAML, XML, front matter, and binary.
@@ -186,8 +180,6 @@ Formatters, validators, and converters for JSON, YAML, XML, front matter, and bi
   Convert between binary, decimal, octal and hexadecimal; encode and decode text and Base64; and calculate with binary arithmetic, bitwise and shift operations in your browser.
   [Launch →](https://app.sergeyromanenko.com/binary-converter/)
 
-04
-
 ## Security & Cryptography
 
 Client-side encryption, hashing, random tokens, ULIDs, and classical ciphers.
@@ -219,8 +211,6 @@ Client-side encryption, hashing, random tokens, ULIDs, and classical ciphers.
   ### [Cipher Toolkit](https://sergeyromanenko.com/applications/cipher-toolkit/)
   Fourteen classical ciphers in one place. Choose a cipher, set its key, and encrypt or decrypt text with the algorithm running entirely in your browser.
   [Launch →](https://app.sergeyromanenko.com/cipher-toolkit/)
-
-05
 
 ## Time, Travel & Calculations
 
@@ -264,8 +254,6 @@ Time zones, world clocks, coordinates, units, speeds, and reference currencies.
   Calculate speed, distance or time from the other two, with consistent unit conversion for metric and imperial units.
   [Launch →](https://app.sergeyromanenko.com/speed-distance-time-calculator/)
 
-06
-
 ## Images, QR & Media
 
 QR code generation, favicon packages, and focused video looping.
@@ -287,8 +275,6 @@ QR code generation, favicon packages, and focused video looping.
   ### [YouTube on Repeat](https://sergeyromanenko.com/applications/youtube-on-repeat/)
   Paste a YouTube URL and loop the whole video or a precise A–B section, with playback-speed control and keyboard shortcuts. Runs entirely in your browser.
   [Launch →](https://app.sergeyromanenko.com/youtube-on-repeat/)
-
-07
 
 ## Games & Puzzles
 

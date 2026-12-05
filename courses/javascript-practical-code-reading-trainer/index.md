@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A trainer for reading other people’s JavaScript code. No problem statements and no hints — only code, input data and the expected result. You learn to follow program logic, find bugs and fix code under conditions close to real work and technical interviews.
 
-Paid — 12 lessons — 1,007 enrollments — 11 reviews
+Paid — 12 lessons — 1,008 enrollments — 11 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/269671/)
 
@@ -35,7 +35,7 @@ Russian
 - **Level:** Intermediate
 - **Language:** Russian
 - **Lessons:** 12
-- **Enrollments:** 1,007
+- **Enrollments:** 1,008
 
 ## About this course
 
@@ -96,7 +96,7 @@ Course facts
 - **Language:** Russian
 - **Lessons:** 12
 - **Modules:** 6
-- **Enrollments:** 1,007
+- **Enrollments:** 1,008
 - **Reviews:** 11
 - **Certificates issued:** 79
 - **Author:** Sergey Romanenko
@@ -106,7 +106,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-Practical JavaScript Code Reading Trainer is an intermediate JavaScript course, published on Stepik by Sergey Romanenko, taught in Russian, 12 lessons, 1,007 enrollments, rated 5.0 out of 5 across 11 reviews and a paid course.
+Practical JavaScript Code Reading Trainer is an intermediate JavaScript course, published on Stepik by Sergey Romanenko, taught in Russian, 12 lessons, 1,008 enrollments, rated 5.0 out of 5 across 11 reviews and a paid course.
 
 ## More in JavaScript
 

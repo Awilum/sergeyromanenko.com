@@ -52,11 +52,11 @@ The material is the same SQL teaching that runs in the online courses: the order
 
 Stars
 
-5
+6
 
 Releases
 
-1,666
+1,714
 
 Release downloads
 

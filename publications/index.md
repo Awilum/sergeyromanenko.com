@@ -35,7 +35,6 @@ Each work has its own page: what it covers, what it comes in as, and where to re
 2 works
 
 - Book
-  No. 01
   ### [Markdown](https://sergeyromanenko.com/publications/it-books/markdown/)
   IT Books
   A free beginner’s book on Markdown — the markup language behind most of what you read on the web, from headings and emphasis to tables and links.
@@ -45,7 +44,6 @@ Each work has its own page: what it covers, what it comes in as, and where to re
   - **Language:** Russian
   Free to read Open the work
 - Book
-  No. 02
   ### [SQL Introduction](https://sergeyromanenko.com/publications/it-books/sql-introduction/)
   IT Books
   A free beginner’s book on SQL and how relational databases actually work — readable online, downloadable as PDF or EPUB, open source on GitHub.

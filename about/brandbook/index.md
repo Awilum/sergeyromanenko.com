@@ -23,7 +23,7 @@ Visual identity · Travel · Everyday life
 
 ![The Campuhan Ridge Walk is in Ubud in Central Bali · Indonesia](https://ik.imagekit.io/awilum/brandbook/indonsia-bali-ubud-campuhan-ridge.webp)
 
-01 · Indonesia
+Indonesia
 
 ## Where the palette began.
 
@@ -42,7 +42,7 @@ I did not simply select a palette. It reflects a real chapter of my life and a p
 
 ![The view from the window of the place I lived.](https://ik.imagekit.io/awilum/brandbook/indonesia-bali-3.webp)
 
-02 · Colour
+Colour
 
 ## The colours I live in.
 
@@ -173,7 +173,7 @@ Warm off-white. Never pure white.
 
 Accent discipline: one dominant terracotta moment per composition. Terracotta marks interaction and the single most important editorial detail. Olive, ochre and stone are supporting editorial colours with narrow jobs. The site is light-only: paper is the ground, ink deep is reserved for dark chapter plates.
 
-03 · EIGER Adventure
+EIGER Adventure
 
 ## An Indonesian brand that became part of everyday exploration.
 
@@ -189,7 +189,7 @@ EIGER is a personal source of inspiration, not an official partner or sponsor of
 
 References: [eigeradventure.com](https://www.eigeradventure.com/) · [eigerindo.co.id/About/history](https://www.eigerindo.co.id/About/history)
 
-04 · Yamaha PG-1
+Yamaha PG-1
 
 ## Yellow motorcycle, green bandana, freedom of movement.
 
@@ -220,7 +220,7 @@ The full story of this motorcycle — 37,000+ km across Vietnam, every modificat
 
 [Yamaha PG-1 long-distance touring experience in Vietnam →](https://sergeyromanenko.com/about/yamaha-pg-1/)
 
-05 · Personal style
+Personal style
 
 ## Clothing, bags, accessories, and everyday aesthetics.
 
@@ -231,7 +231,7 @@ My everyday visual style includes earthy brown tones, olive and natural green, s
 
 ![A photographic journey across Vietnam, covering 7,700 kilometers from Da Nang to the southernmost point of the country and back.](https://ik.imagekit.io/awilum/brandbook/from-danang-to-south-and-back-mui-ca-mau.webp)
 
-06 · Typography
+Typography
 
 ## Three font-families, each with one job.
 
@@ -256,9 +256,9 @@ Calm, readable, set at a measure rather than the page width. Navigation, body co
 
 Marginalia · IBM Plex Mono 400
 
-PLATE 07 / 24 · Hoi An, Vietnam · 2026
+Hoi An, Vietnam · 2026
 
-The field-note layer: dates, locations, counts, formats, plate numbers. Always meta or micro size, in label or muted colour, with tabular numerals. Never prose, never display.
+The field-note layer: dates, locations, counts and formats. Always meta or micro size, in label or muted colour, with tabular numerals. Never prose, never display.
 
 Long-form prose is set at a 34–44rem measure. A page may contain both a display moment and a micro mono moment. Roughly one mono annotation per composition unit.
 

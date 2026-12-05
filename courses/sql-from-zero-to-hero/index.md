@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A large SQL program — from the first queries to advanced language features and practical problem solving. The courses cover the language step by step, reinforce each topic with practice, and build a confident habit of working with data.
 
-Paid — 225 lessons — 91 enrollments — 318 reviews
+Paid — 226 lessons — 93 enrollments — 322 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/279994/)
 
@@ -36,8 +36,8 @@ Russian
 
 - **Level:** Beginner
 - **Language:** Russian
-- **Lessons:** 225
-- **Enrollments:** 91
+- **Lessons:** 226
+- **Enrollments:** 93
 
 ## About this course
 
@@ -63,7 +63,7 @@ Every course is also available separately. Taking the bundle makes sense when yo
 
 ## Program content
 
-7 bundled courses · 225 lessons
+7 bundled courses · 226 lessons
 
 1. 01 [SQL Introduction (RU)](https://sergeyromanenko.com/courses/sql-introduction-ru/) 18 lessons
 2. 02 [SQL Common Table Expressions](https://sergeyromanenko.com/courses/sql-common-table-expressions/) 17 lessons
@@ -71,7 +71,7 @@ Every course is also available separately. Taking the bundle makes sense when yo
 4. 04 [SQL Conditional Logic](https://sergeyromanenko.com/courses/sql-conditional-logic/) 28 lessons
 5. 05 [SQL for Beginners](https://sergeyromanenko.com/courses/sql-for-beginners/) 85 lessons
 6. 06 [Practical SQL Programming Trainer](https://sergeyromanenko.com/courses/sql-practical-trainer/) 26 lessons
-7. 07 [SQL Interview](https://sergeyromanenko.com/courses/sql-interview/) 17 lessons
+7. 07 [SQL Interview](https://sergeyromanenko.com/courses/sql-interview/) 18 lessons
 
 Module titles and lesson counts come from the published course description. Their order and availability can change on Stepik.
 
@@ -87,9 +87,9 @@ No prior SQL is required to start the path. The advanced courses assume confiden
 
 - **Is “SQL from Zero to Hero” free or paid?:** “SQL from Zero to Hero” is a paid program on Stepik.
 - **What language is “SQL from Zero to Hero” taught in?:** “SQL from Zero to Hero” is taught in Russian. This page describes it in English; the lessons themselves are in Russian.
-- **How much content is in “SQL from Zero to Hero”?:** “SQL from Zero to Hero” contains 225 lessons in 7 bundled courses. It is self-paced, so you study on your own schedule.
+- **How much content is in “SQL from Zero to Hero”?:** “SQL from Zero to Hero” contains 226 lessons in 7 bundled courses. It is self-paced, so you study on your own schedule.
 - **Who created “SQL from Zero to Hero”?:** “SQL from Zero to Hero” was created by Sergey Romanenko. It is published on Stepik.
-- **How many learners have reviewed “SQL from Zero to Hero”?:** “SQL from Zero to Hero” has 318 reviews on Stepik, with an average rating of 4.9 out of 5.
+- **How many learners have reviewed “SQL from Zero to Hero”?:** “SQL from Zero to Hero” has 322 reviews on Stepik, with an average rating of 4.9 out of 5.
 - **How do I enroll in “SQL from Zero to Hero”?:** Enrollment and payment for “SQL from Zero to Hero” happen on Stepik: open https://stepik.org/a/279994/ and start there.
 
 Course facts
@@ -98,10 +98,10 @@ Course facts
 - **Access:** Paid
 - **Level:** Beginner
 - **Language:** Russian
-- **Lessons:** 225
+- **Lessons:** 226
 - **Courses in program:** 7
-- **Enrollments:** 91
-- **Reviews:** 318
+- **Enrollments:** 93
+- **Reviews:** 322
 - **Certificates issued:** 0
 - **Author:** Sergey Romanenko
 - **Rating:** 4.9 / 5
@@ -110,7 +110,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-SQL from Zero to Hero is a beginner SQL career program, published on Stepik by Sergey Romanenko, taught in Russian, 225 lessons, 91 enrollments, rated 4.9 out of 5 across 318 reviews and a paid course.
+SQL from Zero to Hero is a beginner SQL career program, published on Stepik by Sergey Romanenko, taught in Russian, 226 lessons, 93 enrollments, rated 4.9 out of 5 across 322 reviews and a paid course.
 
 ## More in SQL
 

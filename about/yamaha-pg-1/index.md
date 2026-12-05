@@ -23,7 +23,7 @@ Personal journal · Vietnam · 2025–present Purchased 2025 · 37,000+ km trave
 
 *YAMAHA PG-1 · YELLOW · VIETNAM*
 
-02 · At a Glance
+At a Glance
 
 ## The figures that define this motorcycle's life so far.
 
@@ -49,7 +49,7 @@ This is my personal Yamaha PG-1, purchased in Vietnam in 2025. We have travelled
 
 *Mũi Cà Mau · THE SOUTHERNMOST POINT · 7,740 KM ROUND TRIP*
 
-03 · A Small Bike for Big Adventures
+A Small Bike for Big Adventures
 
 ## Why the Yamaha PG-1.
 
@@ -78,7 +78,7 @@ The central message is simple: the PG-1 is an enjoyable and practical companion 
 
 *Yamaha PG-1 · Mũi Cà Mau, VIETNAM*
 
-04 · From Stock to My Own Explorer
+From Stock to My Own Explorer
 
 ## The evolution from factory standard to personal Explorer build.
 
@@ -96,14 +96,14 @@ It is worth noting that a Yamaha PG-1 can be adapted to different personal style
 
 These modifications are my personal choices. They are not endorsed by Yamaha Motor Vietnam or Yamaha Motor Co., Ltd., and they may affect the motorcycle's warranty, handling, or legal compliance. Every rider must make their own assessments.
 
-05 · The Modifications
+The Modifications
 
 ## Technical details, practical reasoning, and photographs of each change.
 
 Numbered editorial structure — each modification documented with its purpose,
 specification, and real-world result.
 
-### 05.1 · Kenda Dual-Sport Tyres
+### Kenda Dual-Sport Tyres
 
 Tyres are one of the first important upgrades after purchasing a motorcycle for mixed road conditions. The factory tyres are biased toward urban asphalt; they offer little grip on loose surfaces and puncture easily on sharp gravel.
 
@@ -115,7 +115,7 @@ This is not a claim that punctures are impossible or that this tyre setup is uni
 
 - **Current tyres:** Kenda dual-sport
 
-### 05.2 · Sprockets and Heavy-Duty Chain
+### Sprockets and Heavy-Duty Chain
 
 The factory secondary ratio on the PG-1 is 3.077:1 (13-tooth front sprocket, 40-tooth rear sprocket; Yamaha specifies 3.077, or 40/13, in its documentation). That gearing favours fuel economy and top speed on flat roads. With luggage and on steep mountain roads, the engine spends too much time below its power band. I changed the final drive ratio to address this.
 
@@ -128,7 +128,7 @@ The practical effect: improved low-speed response, noticeably better hill climbi
 - **Chain:** Heavy-duty drive chain
 - **Final drive ratio:** ≈ 3.23:1 (42/13, vs factory 3.077:1, 40/13)
 
-### 05.3 · Custom Protection and Lighting
+### Custom Protection and Lighting
 
 I started with standard front protective guards — the generic steel loops sold as "crash bars" in Vietnamese accessory shops. They offered basic tip-over protection but no mounting points for luggage or auxiliary lights. I subsequently redesigned the arrangement for my own purposes.
 
@@ -140,7 +140,7 @@ I also replaced the main headlight with an LED unit featuring a **yellow Angel E
 - **Lighting modes:** White and yellow
 - **Main headlight:** LED with yellow Angel Eye halo
 
-### 05.4 · Seat, Handlebar and Front Fender
+### Seat, Handlebar and Front Fender
 
 #### Seat
 
@@ -156,7 +156,7 @@ The standard front fender sits low and close to the tyre, which can trap mud and
 
 These are ergonomic and aesthetic changes. I make no claims about improved mechanical performance beyond rider comfort and confidence.
 
-### 05.5 · CarPlay and Windscreen
+### CarPlay and Windscreen
 
 Navigation in Vietnam is essential — road numbers change, signage is inconsistent, and the best routes are often the smaller ones that do not appear on paper maps. I purchased an inexpensive CarPlay-compatible motorcycle display through Lazada and connected it directly to the motorcycle's electrical system using a fused power connection.
 
@@ -166,7 +166,7 @@ I also installed a windscreen positioned in front of the display to provide addi
 
 I do not invent the device brand, operating system, exact model, or electrical specifications here — the unit is an affordable aftermarket product, and the principle (a dedicated motorcycle display with CarPlay/Android Auto) matters more than the specific hardware.
 
-### 05.6 · Tyre Pressure Monitoring System
+### Tyre Pressure Monitoring System
 
 I installed a small tyre pressure monitoring device with external sensors on both valves. It provides real-time tyre pressure and temperature information while riding, displayed on a compact handlebar-mounted unit.
 
@@ -174,7 +174,7 @@ This is useful when travelling long distances, carrying luggage, and moving betw
 
 I only mention parameters confirmed by the actual device: pressure and temperature. Additional displayed values (battery voltage, altitude, etc.) are omitted unless verified.
 
-### 05.7 · Custom Rear Luggage Rack
+### Custom Rear Luggage Rack
 
 This is another important part of the story. I redesigned the rear mounting system multiple times. Two earlier designs failed during use — one cracked at a weld under load, another bent when the motorcycle fell on rough ground. I eventually worked with a local specialist to create a stronger, custom-welded luggage rack based on my own design.
 
@@ -182,7 +182,7 @@ The new solution supports a rear central top case, side luggage, and different c
 
 This experience underscores the practical value of Vietnamese metalworking and welding specialists in adapting motorcycles to personal travel needs. A skilled fabricator can analyse a failed design, understand the load paths, and produce a solution that fits the specific motorcycle and the specific rider's requirements — something no universal catalogue rack can guarantee.
 
-06 · Luggage and Weight Distribution
+Luggage and Weight Distribution
 
 ## Practical packing principles from 37,000 kilometres of touring.
 
@@ -212,7 +212,7 @@ The motorcycle's maximum permissible load (including rider, passenger, luggage a
 - **Centre top case:** ≈ 45 litres
 - **Mounting:** Custom-welded rear rack
 
-07 · Maintenance and Lessons from the Road
+Maintenance and Lessons from the Road
 
 ## Long-distance motorcycle touring requires regular attention to maintenance.
 
@@ -250,7 +250,7 @@ I do not invent service intervals, oil grades, pressures, torque values, or part
 - **Brake pads wear faster in the mountains.** Inspect before and after every major pass.
 - **Electrical connections corrode.** Dielectric grease on every connector prevents mysterious failures.
 
-08 · Yamaha PG-1 Factory Specifications
+Yamaha PG-1 Factory Specifications
 
 ## Original factory technical data for the Vietnamese market version.
 
@@ -295,7 +295,7 @@ References: [Yamaha PG-1 standard version (Yamaha Motor Vietnam)](https://yamaha
 
 **Important distinction:** This is the original factory specification section. My modified sprockets, tyres, seat, lighting, luggage rack, CarPlay display, TPMS, and other components must not be presented as factory equipment.
 
-09 · Should You Buy a Yamaha PG-1 for Travelling in Vietnam?
+Should You Buy a Yamaha PG-1 for Travelling in Vietnam?
 
 ## An honest buying perspective from one owner, not from a dealership.
 
@@ -310,7 +310,7 @@ It is narrow, light (107 kg in standard trim), low (795 mm seat height) and easy
 
 #### Advantages in cities, rural areas and mountain roads
 
-In cities, filtering, parking and low-speed balance are effortless, and fuel consumption stays modest even with luggage. In rural areas, it slips over unpaved village lanes, ferry ramps and light dirt tracks without drama. On mountain roads, it is stable at a sensible pace, the low centre of gravity helps on hairpins, and my 42-tooth rear sprocket (Section 05.2) cured the factory gearing's laziness on steep gradients with luggage. The weak points on long days are the stock seat (firm), the stock lighting (weak at night) and the rear drum brake (adequate, not generous).
+In cities, filtering, parking and low-speed balance are effortless, and fuel consumption stays modest even with luggage. In rural areas, it slips over unpaved village lanes, ferry ramps and light dirt tracks without drama. On mountain roads, it is stable at a sensible pace, the low centre of gravity helps on hairpins, and my 42-tooth rear sprocket (see Sprockets and Heavy-Duty Chain) cured the factory gearing's laziness on steep gradients with luggage. The weak points on long days are the stock seat (firm), the stock lighting (weak at night) and the rear drum brake (adequate, not generous).
 
 #### Limitations a potential buyer should understand
 
@@ -318,7 +318,7 @@ The 113.7 cc engine is the defining fact. Acceleration is modest, overtaking on 
 
 #### Modifications worth considering for touring
 
-In the order I actually needed them: dual-sport tyres, shorter final-drive gearing, a softer seat, raised handlebars, auxiliary lighting for night riding, a secure custom luggage rack, and tyre pressure monitoring. Navigation (my CarPlay display) earns its keep on unfamiliar roads. Every one of these is documented in Section 05 with the real-world result. None of them are exotic: most are available through the Vietnamese aftermarket or fabricated by local workshops.
+In the order I actually needed them: dual-sport tyres, shorter final-drive gearing, a softer seat, raised handlebars, auxiliary lighting for night riding, a secure custom luggage rack, and tyre pressure monitoring. Navigation (my CarPlay display) earns its keep on unfamiliar roads. Every one of these is documented under The Modifications with the real-world result. None of them are exotic: most are available through the Vietnamese aftermarket or fabricated by local workshops.
 
 #### Is it suitable for long-distance travel?
 
@@ -330,7 +330,7 @@ Buy it if you like slower travel, smaller roads, local food stops and out-of-the
 
 I still reach for this motorcycle first for going away. That is the most honest recommendation I can give.
 
-10 · Is the Yamaha PG-1 Good for Exploring Vietnam?
+Is the Yamaha PG-1 Good for Exploring Vietnam?
 
 ## An honest assessment based on 37,000+ kilometres of personal experience.
 
@@ -348,7 +348,7 @@ Who may enjoy this motorcycle, and where its limitations lie.
 
 - **Small engine capacity.** 113.7 cc means limited acceleration, limited top speed (approximately 90–95 km/h indicated in stock form, lower with my gearing), and limited overtaking ability on highways.
 - **Naturally limited high-speed performance.** Sustained speeds above 80 km/h place the engine under continuous high load. This is not a highway cruiser.
-- **Touring comfort depends on personal modifications.** The stock seat, handlebar, and wind protection are adequate for city commuting, not for multi-day journeys. My comfort is the result of the changes documented in Section 05.
+- **Touring comfort depends on personal modifications.** The stock seat, handlebar, and wind protection are adequate for city commuting, not for multi-day journeys. My comfort is the result of the changes documented under The Modifications.
 - **It requires realistic expectations and regular maintenance.** A PG-1 ridden 400 km a day, loaded, on rough roads, is operating well beyond its design intent. It will survive — but only if you maintain it.
 
 The overall conclusion is personal rather than promotional: after more than 37,000 kilometres, this little yellow Yamaha has become my trusted companion for exploring Vietnam. It is not the right motorcycle for everyone, and it is not the right motorcycle for every terrain. But for the way I travel — slow, curious, on the smaller roads — it is hard to imagine a better partner.

@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A hands-on Java trainer built around a wide range of programming tasks, from classic exercises to the problems asked in technical interviews at large companies. You work through variables, data types, control structures, loops, functions and algorithms until writing Java becomes second nature.
 
-Paid — 34 lessons — 19,466 enrollments — 32 reviews
+Paid — 34 lessons — 19,467 enrollments — 33 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/182389/)
 
@@ -35,7 +35,7 @@ Russian
 - **Level:** Intermediate
 - **Language:** Russian
 - **Lessons:** 34
-- **Enrollments:** 19,466
+- **Enrollments:** 19,467
 
 ## About this course
 
@@ -90,8 +90,8 @@ Basic computer science and mathematics, plus a basic working knowledge of Java. 
 - **What language is “Practical Java Programming Trainer” taught in?:** “Practical Java Programming Trainer” is taught in Russian. This page describes it in English; the lessons themselves are in Russian.
 - **How much content is in “Practical Java Programming Trainer”?:** “Practical Java Programming Trainer” contains 34 lessons in 9 modules. It is self-paced, so you study on your own schedule.
 - **Who created “Practical Java Programming Trainer”?:** “Practical Java Programming Trainer” was created by Sergey Romanenko. It is published on Stepik.
-- **Does “Practical Java Programming Trainer” give a certificate?:** Yes. Stepik has issued 203 certificates to learners who completed “Practical Java Programming Trainer”.
-- **How many learners have reviewed “Practical Java Programming Trainer”?:** “Practical Java Programming Trainer” has 32 reviews on Stepik, with an average rating of 4.9 out of 5.
+- **Does “Practical Java Programming Trainer” give a certificate?:** Yes. Stepik has issued 204 certificates to learners who completed “Practical Java Programming Trainer”.
+- **How many learners have reviewed “Practical Java Programming Trainer”?:** “Practical Java Programming Trainer” has 33 reviews on Stepik, with an average rating of 4.9 out of 5.
 - **How do I enroll in “Practical Java Programming Trainer”?:** Enrollment and payment for “Practical Java Programming Trainer” happen on Stepik: open https://stepik.org/a/182389/ and start there.
 
 Course facts
@@ -102,9 +102,9 @@ Course facts
 - **Language:** Russian
 - **Lessons:** 34
 - **Modules:** 9
-- **Enrollments:** 19,466
-- **Reviews:** 32
-- **Certificates issued:** 203
+- **Enrollments:** 19,467
+- **Reviews:** 33
+- **Certificates issued:** 204
 - **Author:** Sergey Romanenko
 - **Rating:** 4.9 / 5
 
@@ -112,7 +112,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-Practical Java Programming Trainer is an intermediate Java course, published on Stepik by Sergey Romanenko, taught in Russian, 34 lessons, 19,466 enrollments, rated 4.9 out of 5 across 32 reviews and a paid course.
+Practical Java Programming Trainer is an intermediate Java course, published on Stepik by Sergey Romanenko, taught in Russian, 34 lessons, 19,467 enrollments, rated 4.9 out of 5 across 33 reviews and a paid course.
 
 ## More in Java
 

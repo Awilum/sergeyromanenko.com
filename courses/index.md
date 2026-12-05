@@ -13,7 +13,7 @@ robots: "index, follow"
 
 # Teaching what took me years to work out.
 
-74,635 enrollments — 26 courses — 1,089 lessons — 25 Russian — 1 English
+74,791 enrollments — 26 courses — 1,090 lessons — 25 Russian — 1 English
 
 26 courses on programming and data, most of them trainers: long sequences of problems to solve rather than videos to sit through. They exist because the hard part of learning to program is not understanding syntax — it is finding out, forty times in a row, whether you actually understood what you thought you understood.
 
@@ -21,7 +21,7 @@ robots: "index, follow"
 
 Total enrollments across all published courses
 
-74,635
+74,791
 
 Every figure on this page comes from the local course dataset, refreshed from the Stepik statistics API. It counts enrollments: someone who enrolled in several courses is counted once per course. Enrollment happens on Stepik.
 
@@ -29,10 +29,10 @@ Every figure on this page comes from the local course dataset, refreshed from th
 - **Programs:** 6
 - **Free courses:** 5
 - **Paid courses:** 21
-- **Reviews:** 1,395
+- **Reviews:** 1,400
 - **Average rating:** 4.86
-- **Certificates issued:** 7,134
-- **Lessons:** 1,089
+- **Certificates issued:** 7,161
+- **Lessons:** 1,090
 
 ## Learning paths
 
@@ -41,8 +41,6 @@ Every figure on this page comes from the local course dataset, refreshed from th
 A program bundles several courses into one enrollment and one order. Take it when you want the whole route rather than a single piece of practice.
 
 Java
-
-Path 01
 
 ### [Junior Java Developer](https://sergeyromanenko.com/courses/junior-java-developer/)
 
@@ -59,8 +57,6 @@ Paid Open the path
 
 Front-End Development
 
-Path 02
-
 ### [Front-End Development](https://sergeyromanenko.com/courses/front-end-development/)
 
 A five-course program covering modern web application building from scratch: HTML and CSS markup and styling, JavaScript from syntax to real front-end work, the React library, and Bootstrap 5 for rapid…
@@ -76,8 +72,6 @@ Paid Open the path
 
 JavaScript
 
-Path 03
-
 ### [JavaScript from Zero to Hero](https://sergeyromanenko.com/courses/javascript-from-zero-to-hero/)
 
 A structured learning path from JavaScript zero to confident: theory, practice, trainers and tests that build a durable foundation for real problems, technical interviews and further study of the JavaScript…
@@ -87,13 +81,11 @@ Practical JavaScript Programming Trainer · Practical JavaScript Code Reading Tr
 - **Level:** Beginner
 - **Bundled courses:** 5 courses
 - **Lessons:** 574 lessons
-- **Enrollments:** 55 enrollments
+- **Enrollments:** 56 enrollments
 
 Paid Open the path
 
 SQL
-
-Path 04
 
 ### [SQL from Zero to Hero](https://sergeyromanenko.com/courses/sql-from-zero-to-hero/)
 
@@ -103,14 +95,12 @@ SQL Introduction (RU) · SQL Common Table Expressions · SQL Window Functions ·
 
 - **Level:** Beginner
 - **Bundled courses:** 7 courses
-- **Lessons:** 225 lessons
-- **Enrollments:** 91 enrollments
+- **Lessons:** 226 lessons
+- **Enrollments:** 93 enrollments
 
 Paid Open the path
 
 Programming
-
-Path 05
 
 ### [Practical Programming Trainers](https://sergeyromanenko.com/courses/practical-programming-trainers/)
 
@@ -126,8 +116,6 @@ Practical C# Programming Trainer · Practical Go Programming Trainer · Practica
 Paid Open the path
 
 Data Engineering
-
-Path 06
 
 ### [Data Engineer](https://sergeyromanenko.com/courses/data-engineer/)
 
@@ -164,8 +152,6 @@ Paid Open the path
 
  Python 1 
 
-01
-
 ### SQL
 
 8 courses · Beginner · Intermediate
@@ -178,7 +164,7 @@ Paid Open the path
   - **Language:** English
   - **Lessons:** 30 lessons
   - **Modules:** 10 modules
-  - **Enrollments:** 7,908 enrollments
+  - **Enrollments:** 7,920 enrollments
   - **Rating:** 4.8 ★ ( 253 )
   Free
   View course
@@ -190,8 +176,8 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 18 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 3,585 enrollments
-  - **Rating:** 4.9 ★ ( 115 )
+  - **Enrollments:** 3,671 enrollments
+  - **Rating:** 4.9 ★ ( 118 )
   Free
   View course
 - Course
@@ -202,7 +188,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 26 lessons
   - **Modules:** 6 modules
-  - **Enrollments:** 2,315 enrollments
+  - **Enrollments:** 2,316 enrollments
   - **Rating:** 4.9 ★ ( 30 )
   Paid
   View course
@@ -214,7 +200,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 85 lessons
   - **Modules:** 19 modules
-  - **Enrollments:** 927 enrollments
+  - **Enrollments:** 929 enrollments
   - **Rating:** 4.8 ★ ( 79 )
   Paid
   View course
@@ -224,10 +210,10 @@ Paid Open the path
 
   - **Level:** Beginner
   - **Language:** Russian
-  - **Lessons:** 17 lessons
-  - **Modules:** 3 modules
-  - **Enrollments:** 1,090 enrollments
-  - **Rating:** 4.7 ★ ( 40 )
+  - **Lessons:** 18 lessons
+  - **Modules:** 4 modules
+  - **Enrollments:** 1,111 enrollments
+  - **Rating:** 4.6 ★ ( 41 )
   Free
   View course
 - Course
@@ -238,7 +224,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 28 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 614 enrollments
+  - **Enrollments:** 616 enrollments
   - **Rating:** 5.0 ★ ( 14 )
   Paid
   View course
@@ -250,7 +236,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 34 lessons
   - **Modules:** 10 modules
-  - **Enrollments:** 536 enrollments
+  - **Enrollments:** 538 enrollments
   - **Rating:** 4.9 ★ ( 22 )
   Paid
   View course
@@ -262,12 +248,10 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 17 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 412 enrollments
+  - **Enrollments:** 415 enrollments
   - **Rating:** 4.9 ★ ( 18 )
   Paid
   View course
-
-02
 
 ### JavaScript
 
@@ -281,7 +265,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 30 lessons
   - **Modules:** 5 modules
-  - **Enrollments:** 9,745 enrollments
+  - **Enrollments:** 9,755 enrollments
   - **Rating:** 4.9 ★ ( 142 )
   Free
   View course
@@ -293,7 +277,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 303 lessons
   - **Modules:** 43 modules
-  - **Enrollments:** 2,236 enrollments
+  - **Enrollments:** 2,238 enrollments
   - **Rating:** 4.8 ★ ( 86 )
   Paid
   View course
@@ -305,7 +289,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 56 lessons
   - **Modules:** 13 modules
-  - **Enrollments:** 895 enrollments
+  - **Enrollments:** 896 enrollments
   - **Rating:** 5.0 ★ ( 10 )
   Paid
   View course
@@ -317,7 +301,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 12 lessons
   - **Modules:** 6 modules
-  - **Enrollments:** 1,007 enrollments
+  - **Enrollments:** 1,008 enrollments
   - **Rating:** 5.0 ★ ( 11 )
   Paid
   View course
@@ -329,12 +313,10 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 173 lessons
   - **Modules:** 26 modules
-  - **Enrollments:** 821 enrollments
+  - **Enrollments:** 822 enrollments
   - **Rating:** 4.5 ★ ( 17 )
   Paid
   View course
-
-03
 
 ### C#
 
@@ -353,8 +335,6 @@ Paid Open the path
   Paid
   View course
 
-04
-
 ### Go
 
 1 course · Intermediate
@@ -372,8 +352,6 @@ Paid Open the path
   Paid
   View course
 
-05
-
 ### Java
 
 1 course · Intermediate
@@ -386,12 +364,10 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 34 lessons
   - **Modules:** 9 modules
-  - **Enrollments:** 19,466 enrollments
-  - **Rating:** 4.9 ★ ( 32 )
+  - **Enrollments:** 19,467 enrollments
+  - **Rating:** 4.9 ★ ( 33 )
   Paid
   View course
-
-06
 
 ### Kotlin
 
@@ -410,8 +386,6 @@ Paid Open the path
   Paid
   View course
 
-07
-
 ### Markdown
 
 1 course · Beginner
@@ -424,12 +398,10 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 31 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 6,468 enrollments
+  - **Enrollments:** 6,476 enrollments
   - **Rating:** 4.9 ★ ( 478 )
   Free
   View course
-
-08
 
 ### PHP
 
@@ -447,8 +419,6 @@ Paid Open the path
   - **Rating:** 5.0 ★ ( 3 )
   Paid
   View course
-
-09
 
 ### Python
 
@@ -473,7 +443,7 @@ About the author
 
 **Knowledge collected during the journey and shared.** What began as an independent IT education project on the **Stepik platform** has grown into a broader practice: turning field experience into practical learning. The catalog covers **programming, software development, data analysis, and related areas of information technology**, combining structured courses, interactive exercises, and hands-on training.
 
-These courses are designed to turn theoretical knowledge into **practical skills through hands-on learning and interactive tasks**. The project has reached **74,635 enrollments** across its **26 published courses** on Stepik, backed by **1,395 learner reviews** — an established independent educational project with a growing international audience.
+These courses are designed to turn theoretical knowledge into **practical skills through hands-on learning and interactive tasks**. The project has reached **74,791 enrollments** across its **26 published courses** on Stepik, backed by **1,400 learner reviews** — an established independent educational project with a growing international audience.
 
 In **2023, Sergey Romanenko received a Stepik Award in the “Breakthrough of the Year” category** for the project, recognizing its development and achievements on the platform. The courses also regularly appear among **Stepik’s best-selling and fastest-growing courses**, reflecting their continued reach and engagement among learners.
 
@@ -483,14 +453,14 @@ In **2023, Sergey Romanenko received a Stepik Award in the “Breakthrough of th
 
 [stepstat.ru ↗](https://stepstat.ru/)
 
-- **Learners:** +1,400
-- **Followers:** +893
-- **Certificates:** +250
-- **Reviews:** +47
-- **Reputation:** +55,286
+- **Learners:** +1,333
+- **Followers:** +862
+- **Certificates:** +238
+- **Reviews:** +39
+- **Reputation:** +53,488
 - **Courses:** 0
-- **Lessons:** +2
-- **Rating:** +0.003
+- **Lessons:** +3
+- **Rating:** 0
 
 Next
 

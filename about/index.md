@@ -35,25 +35,17 @@ How it connects
 
 ## Different disciplines. A shared curiosity about how the world works.
 
-01
-
 ### Engineering — Understanding How Things Work
 
 My work in software has taught me to approach complicated problems with curiosity, patience, and a willingness to look beneath the surface. I work with application architecture, frontend development, APIs, testing, and independent technical projects. I continue to explore software through research and development, building practical solutions and investigating better ways to solve real problems.
-
-02
 
 ### Education — Making Knowledge Useful
 
 I turn technical experience into learning resources that help people understand concepts and apply them independently. Through programming courses, practical exercises, books, documentation, and mentoring, I work to make complex subjects more approachable without stripping away the details that matter.
 
-03
-
 ### Photography — Paying Attention to People and Place
 
 Photography gives me a way to explore the world through direct observation. I photograph people, streets, architecture, and everyday situations, with a growing focus on travel, street, portrait, and documentary photography. My personal projects explore the quieter and more complicated sides of human experience: belonging, distance, memory, and the feeling of trying to find a place in the world.
-
-04
 
 ### Independent Creation — Building and Sharing
 
@@ -63,11 +55,11 @@ Stepik
 
 ## Practical education at scale.
 
-74,635
+74,791
 
 Course enrollments
 
-1,395
+1,400
 
 Course reviews
 
@@ -75,11 +67,11 @@ Course reviews
 
 Published courses
 
-1,089
+1,090
 
 Lessons
 
-Source: [Stepik Stats](https://stepstat.ru/user/561566563) · Snapshot: December 1, 2026 · Entire author catalog. Enrollment counts are enrollments, not unique learners. [The full Stepik project →](https://sergeyromanenko.com/about/stepik/)
+Source: [Stepik Stats](https://stepstat.ru/user/561566563) · Snapshot: December 5, 2026 · Entire author catalog. Enrollment counts are enrollments, not unique learners. [The full Stepik project →](https://sergeyromanenko.com/about/stepik/)
 
 Recognition
 
@@ -91,7 +83,7 @@ No. 25
 
 Stepik Stats author reputation ranking
 
-Ranked No. 25 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of December 1, 2026).
+Ranked No. 25 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of December 5, 2026).
 
 Stepik Awards 2023
 
@@ -107,133 +99,107 @@ Professional endorsements
 
 Professional recognition begins with the people behind it. These are colleagues, each of whom endorsed specific skills on my LinkedIn profile. Every name below links to the person who gave that recognition, with the skills they endorsed listed underneath.
 
-- 01
-  ### [Anastasiia Greca](https://www.linkedin.com/in/aastudiospro)
+- **[Anastasiia Greca](https://www.linkedin.com/in/aastudiospro)**
   AA Studios Founder
   Endorsed my skills in AJAX, Bower, CodeIgniter, CSS, Front-end, FuelPHP, Git, GruntJS, GulpJS, HTML, JavaScript, JIRA, jQuery, jQuery Mobile, LESS, Material Design, Mercurial, Monstra, Node.js, Open Source, PHP, Scrum, SEO, Subversion, User Interface Design, Web Design, Web Development, Web Performance, XML, Yii.
   30 skills endorsed
-- 02
-  ### [Artsiom Rusau](https://www.linkedin.com/in/artsiomrusau)
+- **[Artsiom Rusau](https://www.linkedin.com/in/artsiomrusau)**
   Founder of Rusau Learn
   Endorsed my skills in C#, Data Engineering, Educational Programs, English, HTML, Java, JavaScript, Kotlin, Online Course Creation, PHP, Python (Programming Language), SQL, Teaching, Technical Writing.
   14 skills endorsed
-- 03
-  ### [Elena Uvarova](https://www.linkedin.com/in/elenauvarova)
+- **[Elena Uvarova](https://www.linkedin.com/in/elenauvarova)**
   Product Designer & UX/UI Designer
   Endorsed my skills in AJAX, API Development, Bower, C++, CodeIgniter, CSS, Delphi, English, Front-end, FuelPHP, Git, GruntJS, GulpJS, HTML, JavaScript, JIRA, jQuery, jQuery Mobile, JSON, Kanban, Laravel, LESS, Material Design, Mentoring, Mercurial, MongoDB, MySQL, Node.js, Open Source, PHP, PostgreSQL, QA Engineering, Quality Assurance, REST APIs, Scrum, SEO, SQL, Subversion, Symfony Framework, Teaching, Web Design, Web Development, Web Performance, WordPress, XML, YAML, Yii.
   47 skills endorsed
-- 04
-  ### [Katsiaryna Lebiadzevich](https://www.linkedin.com/in/lebedevich-es)
+- **[Katsiaryna Lebiadzevich](https://www.linkedin.com/in/lebedevich-es)**
   Senior QA Engineer
   Endorsed my skills in C++, CSS, Delphi, English, Front-end, Git, GruntJS, HTML, JavaScript, Laravel, Mentoring, MongoDB, MySQL, PHP, PostgreSQL, REST APIs, SEO, SQL, Symfony Framework, Teaching, Web Development, WordPress, Yii.
   23 skills endorsed
-- 05
-  ### [Igor Aniskevich](https://www.linkedin.com/in/igor-aniskevich)
+- **[Igor Aniskevich](https://www.linkedin.com/in/igor-aniskevich)**
   Senior Full-Stack Engineer
   Endorsed my skills in AJAX, API Development, Bower, C++, CodeIgniter, CSS, Delphi, English, Front-end, FuelPHP, Git, GruntJS, GulpJS, HTML, JavaScript, JIRA, jQuery, jQuery Mobile, Kanban, LESS, Mentoring, Mercurial, MongoDB, MySQL, Node.js, Open Source, PHP, PostgreSQL, QA Engineering, Quality Assurance, REST APIs, Scrum, SEO, SQL, Subversion, Symfony Framework, Teaching, User Interface Design, Web Design, Web Development, Web Performance, WordPress, XML, YAML, Yii.
   45 skills endorsed
-- 06
-  ### [Alexander Filetkin](https://www.linkedin.com/in/alexander-filetkin)
+- **[Alexander Filetkin](https://www.linkedin.com/in/alexander-filetkin)**
   Senior Technical Product Manager
   Endorsed my skills in CSS, Front-end, Git, GruntJS, GulpJS, HTML, JavaScript, jQuery, jQuery Mobile, LESS, Mentoring, Node.js, PHP, REST APIs, SEO, SQL, Teaching, Web Development, Yii.
   19 skills endorsed
-- 07
-  ### [Anton Pinchuk](https://www.linkedin.com/in/antonpinchuk)
+- **[Anton Pinchuk](https://www.linkedin.com/in/antonpinchuk)**
   AI & Engineering Transformation Leader
   Endorsed my skills in CSS, Web Development.
   2 skills endorsed
-- 08
-  ### [Alex Belous](https://www.linkedin.com/in/alexbelous)
+- **[Alex Belous](https://www.linkedin.com/in/alexbelous)**
   CTO at Onix-Systems
   Endorsed my skills in JavaScript, Web Development.
   2 skills endorsed
-- 09
-  ### [Athanasios Kollyris](https://www.linkedin.com/in/athanassioskollyris)
+- **[Athanasios Kollyris](https://www.linkedin.com/in/athanassioskollyris)**
   Web Designer & UX Designer
   Endorsed my skills in Front-end.
   1 skill endorsed
-- 10
-  ### [Chandima Jayawardana](https://www.linkedin.com/in/chandima-jayawardana-710604155)
+- **[Chandima Jayawardana](https://www.linkedin.com/in/chandima-jayawardana-710604155)**
   People Management and Delivery
   Endorsed my skills in C++, CSS, English, Front-end, HTML, JavaScript, Mentoring, MongoDB, MySQL, PostgreSQL, SQL, Web Development.
   12 skills endorsed
-- 11
-  ### [Kate Tarycheva](https://www.linkedin.com/in/kate-tarycheva)
+- **[Kate Tarycheva](https://www.linkedin.com/in/kate-tarycheva)**
   Founder of the Pandalang Chinese Language school
   Endorsed my skills in English, PostgreSQL, WordPress.
   3 skills endorsed
-- 12
-  ### [Игорь Поюров](https://www.linkedin.com/in/poiurov)
+- **[Игорь Поюров](https://www.linkedin.com/in/poiurov)**
   Head of recruitment
   Endorsed my skills in CSS, English, Front-end, Git, HTML, JavaScript, Mentoring, MongoDB, MySQL, PHP, PostgreSQL, REST APIs, SEO, SQL, Symfony Framework, Teaching, Web Development, WordPress, Yii.
   19 skills endorsed
-- 13
-  ### [Maiia Bocharova](https://www.linkedin.com/in/maiia-bocharova-phd-2533b51b6)
+- **[Maiia Bocharova](https://www.linkedin.com/in/maiia-bocharova-phd-2533b51b6)**
   Senior NLP engineer
   Endorsed my skills in English, Mentoring, MongoDB, MySQL, PostgreSQL, Symfony Framework, WordPress, Yii.
   8 skills endorsed
-- 14
-  ### [Dmitry Vorushilo](https://www.linkedin.com/in/dvorushilo)
+- **[Dmitry Vorushilo](https://www.linkedin.com/in/dvorushilo)**
   Senior Backend Software Engineer
   Endorsed my skills in CSS, Front-end, Git, GruntJS, GulpJS, HTML, JavaScript, jQuery, jQuery Mobile, LESS, Mentoring, Node.js, PHP, REST APIs, SEO, SQL, Teaching, Web Development, Yii.
   19 skills endorsed
-- 15
-  ### [Liliya Shageyeva](https://www.linkedin.com/in/liliya-shageyeva)
+- **[Liliya Shageyeva](https://www.linkedin.com/in/liliya-shageyeva)**
   Product & Program Delivery Leader
   Endorsed my skills in Front-end, HTML, JavaScript, PHP, SQL, Teaching.
   6 skills endorsed
-- 16
-  ### [Oksana Ramashchenko](https://www.linkedin.com/in/aksana-ramashchanka)
+- **[Oksana Ramashchenko](https://www.linkedin.com/in/aksana-ramashchanka)**
   Delivery & Governance Leader. Certified Professional Scrum Master
   Endorsed my skills in CSS, Front-end, Git, GruntJS, GulpJS, HTML, JavaScript, jQuery, jQuery Mobile, LESS, Node.js, PHP, REST APIs, SEO, SQL, Web Development, Yii.
   17 skills endorsed
-- 17
-  ### [Ivan Doronin](https://www.linkedin.com/in/ivandoronin)
+- **[Ivan Doronin](https://www.linkedin.com/in/ivandoronin)**
   AI & Digital Transformation Leader
   Endorsed my skills in Front-end, PHP, Web Development.
   3 skills endorsed
-- 18
-  ### [Emre Ergin](https://www.linkedin.com/in/emre-ergin-9786a323b)
+- **[Emre Ergin](https://www.linkedin.com/in/emre-ergin-9786a323b)**
   Assistant Professor at Bolu Abant İzzet Baysal University
   Endorsed my skills in Front-end, JavaScript, Web Development.
   3 skills endorsed
-- 19
-  ### [Anton Riabukha](https://www.linkedin.com/in/anton-riabukha)
+- **[Anton Riabukha](https://www.linkedin.com/in/anton-riabukha)**
   Operations & Delivery Leader
   Endorsed my skills in CSS, Web Development.
   2 skills endorsed
-- 20
-  ### [Eugene Loy](https://www.linkedin.com/in/eugeneloy)
+- **[Eugene Loy](https://www.linkedin.com/in/eugeneloy)**
   Software Developer
   Endorsed my skills in CSS, Front-end, HTML, JavaScript, LESS, Monstra, PHP, Web Development.
   8 skills endorsed
-- 21
-  ### [Maxim Bondarenko](https://www.linkedin.com/in/ma-bondarenko)
+- **[Maxim Bondarenko](https://www.linkedin.com/in/ma-bondarenko)**
   Senior Frontend Developer
   Endorsed my skills in CSS, Front-end, Git, GruntJS, GulpJS, HTML, JavaScript, LESS, PHP, Web Development.
   10 skills endorsed
-- 22
-  ### [Vladyslav Kudryk](https://www.linkedin.com/in/vkudrik)
+- **[Vladyslav Kudryk](https://www.linkedin.com/in/vkudrik)**
   DevOps & Cloud Infrastructure Leader. Cybersecurity & Digital Resilience
   Endorsed my skills in CSS, Front-end, PHP, Web Development.
   4 skills endorsed
-- 23
-  ### [Victor Pristupa](https://www.linkedin.com/in/vadiazu)
+- **[Victor Pristupa](https://www.linkedin.com/in/vadiazu)**
   Frontend Developer
   Endorsed my skills in AJAX, CSS, Front-end, Git, JavaScript, jQuery, PHP, Web Development, XML.
   9 skills endorsed
-- 24
-  ### [Dmytro Shykalenko](https://www.linkedin.com/in/shikalenko)
+- **[Dmytro Shykalenko](https://www.linkedin.com/in/shikalenko)**
   JavaScript Software Engineer
   Endorsed my skills in AJAX, Bower, CodeIgniter, CSS, Front-end, FuelPHP, Git, GruntJS, GulpJS, HTML, JavaScript, JIRA, jQuery, jQuery Mobile, Kanban, LESS, Node.js, Open Source, PHP, Subversion, User Interface Design, Web Development, Web Performance, XML, Yii.
   25 skills endorsed
-- 25
-  ### [Anastasiia Loiko](https://www.linkedin.com/in/anastasiia-loiko-6904b298)
+- **[Anastasiia Loiko](https://www.linkedin.com/in/anastasiia-loiko-6904b298)**
   Software Engineer
   Endorsed my skills in JavaScript, PHP, Web Development.
   3 skills endorsed
-- 26
-  ### [Igor Pastin](https://www.linkedin.com/in/ipastin)
+- **[Igor Pastin](https://www.linkedin.com/in/ipastin)**
   Senior UX/UI Designer. Design Systems Architect
   Endorsed my skills in CSS, HTML, PHP, Web Development.
   4 skills endorsed
@@ -262,7 +228,7 @@ A free beginner’s book on Markdown — the markup language behind most of what
 
 2 releases
 
-783 release downloads
+794 release downloads
 
 [Awilum/markdown ↗](https://github.com/Awilum/markdown)
 
@@ -280,9 +246,9 @@ A free beginner’s book on SQL and how relational databases actually work — r
 
 ★ 35
 
-5 releases
+6 releases
 
-1,666 release downloads
+1,714 release downloads
 
 [Awilum/sql-introduction ↗](https://github.com/Awilum/sql-introduction)
 
