@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A structured SQL course covering syntax, core functions and language constructs, and how to work with SQL databases. Theory, tests and practical tasks take you from the first query to joins, subqueries and unions.
 
-Paid — 85 lessons — 929 enrollments — 79 reviews
+Paid — 85 lessons — 929 enrollments — 80 reviews
 
 [Enroll on Stepik ↗](https://stepik.org/a/133728/)
 
@@ -97,8 +97,8 @@ Basic computer science. No prior SQL is assumed; the course builds from first pr
 - **What language is “SQL for Beginners” taught in?:** “SQL for Beginners” is taught in Russian. This page describes it in English; the lessons themselves are in Russian.
 - **How much content is in “SQL for Beginners”?:** “SQL for Beginners” contains 85 lessons in 19 modules. It is self-paced, so you study on your own schedule.
 - **Who created “SQL for Beginners”?:** “SQL for Beginners” was created by Sergey Romanenko. It is published on Stepik.
-- **Does “SQL for Beginners” give a certificate?:** Yes. Stepik has issued 295 certificates to learners who completed “SQL for Beginners”.
-- **How many learners have reviewed “SQL for Beginners”?:** “SQL for Beginners” has 79 reviews on Stepik, with an average rating of 4.8 out of 5.
+- **Does “SQL for Beginners” give a certificate?:** Yes. Stepik has issued 296 certificates to learners who completed “SQL for Beginners”.
+- **How many learners have reviewed “SQL for Beginners”?:** “SQL for Beginners” has 80 reviews on Stepik, with an average rating of 4.8 out of 5.
 - **How do I enroll in “SQL for Beginners”?:** Enrollment and payment for “SQL for Beginners” happen on Stepik: open https://stepik.org/a/133728/ and start there.
 
 Course facts
@@ -110,8 +110,8 @@ Course facts
 - **Lessons:** 85
 - **Modules:** 19
 - **Enrollments:** 929
-- **Reviews:** 79
-- **Certificates issued:** 295
+- **Reviews:** 80
+- **Certificates issued:** 296
 - **Author:** Sergey Romanenko
 - **Rating:** 4.8 / 5
 
@@ -119,7 +119,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-SQL for Beginners is a beginner SQL course, published on Stepik by Sergey Romanenko, taught in Russian, 85 lessons, 929 enrollments, rated 4.8 out of 5 across 79 reviews and a paid course.
+SQL for Beginners is a beginner SQL course, published on Stepik by Sergey Romanenko, taught in Russian, 85 lessons, 929 enrollments, rated 4.8 out of 5 across 80 reviews and a paid course.
 
 ## More in SQL
 

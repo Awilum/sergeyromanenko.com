@@ -13,7 +13,7 @@ robots: "index, follow"
 
 # Teaching what took me years to work out.
 
-74,791 enrollments — 26 courses — 1,090 lessons — 25 Russian — 1 English
+74,871 enrollments — 26 courses — 1,090 lessons — 25 Russian — 1 English
 
 26 courses on programming and data, most of them trainers: long sequences of problems to solve rather than videos to sit through. They exist because the hard part of learning to program is not understanding syntax — it is finding out, forty times in a row, whether you actually understood what you thought you understood.
 
@@ -21,7 +21,7 @@ robots: "index, follow"
 
 Total enrollments across all published courses
 
-74,791
+74,871
 
 Every figure on this page comes from the local course dataset, refreshed from the Stepik statistics API. It counts enrollments: someone who enrolled in several courses is counted once per course. Enrollment happens on Stepik.
 
@@ -29,9 +29,9 @@ Every figure on this page comes from the local course dataset, refreshed from th
 - **Programs:** 6
 - **Free courses:** 5
 - **Paid courses:** 21
-- **Reviews:** 1,400
+- **Reviews:** 1,404
 - **Average rating:** 4.86
-- **Certificates issued:** 7,161
+- **Certificates issued:** 7,174
 - **Lessons:** 1,090
 
 ## Learning paths
@@ -164,7 +164,7 @@ Paid Open the path
   - **Language:** English
   - **Lessons:** 30 lessons
   - **Modules:** 10 modules
-  - **Enrollments:** 7,920 enrollments
+  - **Enrollments:** 7,936 enrollments
   - **Rating:** 4.8 ★ ( 253 )
   Free
   View course
@@ -176,8 +176,8 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 18 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 3,671 enrollments
-  - **Rating:** 4.9 ★ ( 118 )
+  - **Enrollments:** 3,712 enrollments
+  - **Rating:** 4.9 ★ ( 120 )
   Free
   View course
 - Course
@@ -201,7 +201,7 @@ Paid Open the path
   - **Lessons:** 85 lessons
   - **Modules:** 19 modules
   - **Enrollments:** 929 enrollments
-  - **Rating:** 4.8 ★ ( 79 )
+  - **Rating:** 4.8 ★ ( 80 )
   Paid
   View course
 - Course
@@ -212,7 +212,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 18 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 1,111 enrollments
+  - **Enrollments:** 1,123 enrollments
   - **Rating:** 4.6 ★ ( 41 )
   Free
   View course
@@ -265,7 +265,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 30 lessons
   - **Modules:** 5 modules
-  - **Enrollments:** 9,755 enrollments
+  - **Enrollments:** 9,756 enrollments
   - **Rating:** 4.9 ★ ( 142 )
   Free
   View course
@@ -277,7 +277,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 303 lessons
   - **Modules:** 43 modules
-  - **Enrollments:** 2,238 enrollments
+  - **Enrollments:** 2,239 enrollments
   - **Rating:** 4.8 ★ ( 86 )
   Paid
   View course
@@ -313,7 +313,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 173 lessons
   - **Modules:** 26 modules
-  - **Enrollments:** 822 enrollments
+  - **Enrollments:** 823 enrollments
   - **Rating:** 4.5 ★ ( 17 )
   Paid
   View course
@@ -347,7 +347,7 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 33 lessons
   - **Modules:** 18 modules
-  - **Enrollments:** 776 enrollments
+  - **Enrollments:** 778 enrollments
   - **Rating:** 4.7 ★ ( 14 )
   Paid
   View course
@@ -398,8 +398,8 @@ Paid Open the path
   - **Language:** Russian
   - **Lessons:** 31 lessons
   - **Modules:** 4 modules
-  - **Enrollments:** 6,476 enrollments
-  - **Rating:** 4.9 ★ ( 478 )
+  - **Enrollments:** 6,482 enrollments
+  - **Rating:** 4.9 ★ ( 479 )
   Free
   View course
 
@@ -443,7 +443,7 @@ About the author
 
 **Knowledge collected during the journey and shared.** What began as an independent IT education project on the **Stepik platform** has grown into a broader practice: turning field experience into practical learning. The catalog covers **programming, software development, data analysis, and related areas of information technology**, combining structured courses, interactive exercises, and hands-on training.
 
-These courses are designed to turn theoretical knowledge into **practical skills through hands-on learning and interactive tasks**. The project has reached **74,791 enrollments** across its **26 published courses** on Stepik, backed by **1,400 learner reviews** — an established independent educational project with a growing international audience.
+These courses are designed to turn theoretical knowledge into **practical skills through hands-on learning and interactive tasks**. The project has reached **74,871 enrollments** across its **26 published courses** on Stepik, backed by **1,404 learner reviews** — an established independent educational project with a growing international audience.
 
 In **2023, Sergey Romanenko received a Stepik Award in the “Breakthrough of the Year” category** for the project, recognizing its development and achievements on the platform. The courses also regularly appear among **Stepik’s best-selling and fastest-growing courses**, reflecting their continued reach and engagement among learners.
 
@@ -453,14 +453,14 @@ In **2023, Sergey Romanenko received a Stepik Award in the “Breakthrough of th
 
 [stepstat.ru ↗](https://stepstat.ru/)
 
-- **Learners:** +1,333
-- **Followers:** +862
-- **Certificates:** +238
-- **Reviews:** +39
-- **Reputation:** +53,488
+- **Learners:** +1,285
+- **Followers:** +828
+- **Certificates:** +235
+- **Reviews:** +41
+- **Reputation:** +51,029
 - **Courses:** 0
-- **Lessons:** +3
-- **Rating:** 0
+- **Lessons:** +41
+- **Rating:** +0.001
 
 Next
 

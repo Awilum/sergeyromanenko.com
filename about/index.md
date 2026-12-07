@@ -55,11 +55,11 @@ Stepik
 
 ## Practical education at scale.
 
-74,791
+74,871
 
 Course enrollments
 
-1,400
+1,404
 
 Course reviews
 
@@ -71,7 +71,7 @@ Published courses
 
 Lessons
 
-Source: [Stepik Stats](https://stepstat.ru/user/561566563) · Snapshot: December 5, 2026 · Entire author catalog. Enrollment counts are enrollments, not unique learners. [The full Stepik project →](https://sergeyromanenko.com/about/stepik/)
+Source: [Stepik Stats](https://stepstat.ru/user/561566563) · Snapshot: December 7, 2026 · Entire author catalog. Enrollment counts are enrollments, not unique learners. [The full Stepik project →](https://sergeyromanenko.com/about/stepik/)
 
 Recognition
 
@@ -79,11 +79,11 @@ Recognition
 
 Educational work measured by an independent statistics service built on the Stepik API. The ranking reflects reputation accumulated across the whole author catalog.
 
-No. 25
+No. 24
 
 Stepik Stats author reputation ranking
 
-Ranked No. 25 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of December 5, 2026).
+Ranked No. 24 in the [Stepik Stats author reputation ranking](https://stepstat.ru/authors) (as of December 7, 2026).
 
 Stepik Awards 2023
 
@@ -228,7 +228,7 @@ A free beginner’s book on Markdown — the markup language behind most of what
 
 2 releases
 
-794 release downloads
+796 release downloads
 
 [Awilum/markdown ↗](https://github.com/Awilum/markdown)
 
@@ -248,7 +248,7 @@ A free beginner’s book on SQL and how relational databases actually work — r
 
 6 releases
 
-1,714 release downloads
+1,724 release downloads
 
 [Awilum/sql-introduction ↗](https://github.com/Awilum/sql-introduction)
 
@@ -280,11 +280,11 @@ In 2025 I spent two months living in Bangkok and repeatedly explored Chinatown o
 
 A photographic study of people, rituals and everyday life in Hoi An.
 
-2016
+2024 · Bukit Bintang, Kuala Lumpur, Malaysia
 
-### [Photo Walk and Model Agencies](https://sergeyromanenko.com/photography/photo-walk-and-model-agencies/)
+### [People of Kuala Lumpur's Bukit Bintang](https://sergeyromanenko.com/photography/people-of-kuala-lumpurs-bukit-bintang/)
 
-From 2016 through 2019, I organized creative photo shoots and founded and organized photo walks, bringing photographers and models together to create opportunities for practical experience, collaboration, and portfolio development - working directly with models on creative shoots and other photography projects, providing freelance photography coverage for Sigma Models' fashion shows and agency events, and working as a freelance model scout for Liberty Model Agency.
+Spontaneous street portraits made around Bukit Bintang Crossing during a 20-day stay in Kuala Lumpur in December 2024.
 
 All projects live on [/photography/](https://sergeyromanenko.com/photography/) . The motorcycle that carried the journey is documented in my [Yamaha PG-1 long-distance touring experience in Vietnam](https://sergeyromanenko.com/about/yamaha-pg-1/) .
 
@@ -347,7 +347,8 @@ The record
   #### Books & Publications
   I create educational publications and practical learning resources, including open materials. My publishing work focuses on making technical knowledge accessible through clear explanations, useful examples, and formats that readers can use independently.
 6. present
-  #### Independent Tools & Logic Games
+  #### [Independent Tools & Logic Games](https://sergeyromanenko.com/applications/)
+  [Read the full chapter →](https://sergeyromanenko.com/applications/)
   I build small, practical tools and logic games in response to real needs. These projects combine software development, experimentation, and a preference for useful solutions without unnecessary complexity.
 
 ### Earlier Chapters
@@ -372,7 +373,7 @@ The record
 - **Open source:** I develop and maintain open-source projects, contribute to other people’s software, and publish reusable solutions for developers. My work spans frontend tooling, PHP, JavaScript, content-management systems, and practical development utilities.
 - **Books and publications:** I write and maintain practical educational publications, including open resources on SQL and Markdown. My publishing work focuses on making technical knowledge accessible through clear explanations, examples, and formats that readers can use at their own pace.
 - **Software:** I continue to work with software through independent development, technical problem-solving, and research and development. My background includes frontend engineering, application architecture, APIs, automation, testing, localization, and broader contract development. I remain interested in how software can solve practical problems and how existing systems can be improved.
-- **Tools:** I build small, practical tools in response to real needs, from time-zone and world-clock utilities to photography-planning tools based on solar data. These projects bring together software development, experimentation, and a preference for useful solutions that people can access without unnecessary complexity.
+- **[Tools](https://sergeyromanenko.com/applications/):** I build small, practical tools in response to real needs, from time-zone and world-clock utilities to photography-planning tools based on solar data. These projects bring together software development, experimentation, and a preference for useful solutions that people can access without unnecessary complexity.
 
 ## Currently
 

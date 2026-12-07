@@ -162,10 +162,10 @@ Rights
 
 Another project
 
-## Photo Walk and Model Agencies
+## People of Kuala Lumpur's Bukit Bintang
 
-From 2016 through 2019, I organized creative photo shoots and founded and organized photo walks, bringing photographers and models together to create opportunities for practical experience, collaboration, and portfolio development - working directly with models on creative shoots and other photography projects, providing freelance photography coverage for Sigma Models' fashion shows and agency events, and working as a freelance model scout for Liberty Model Agency.
+Spontaneous street portraits made around Bukit Bintang Crossing during a 20-day stay in Kuala Lumpur in December 2024.
 
-[Read the project](https://sergeyromanenko.com/photography/photo-walk-and-model-agencies/)
+[Read the project](https://sergeyromanenko.com/photography/people-of-kuala-lumpurs-bukit-bintang/)
 
 [All photography](https://sergeyromanenko.com/photography/)

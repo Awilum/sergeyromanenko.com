@@ -18,7 +18,7 @@ robots: "index, follow"
 
 A free assessment course that tests your SQL knowledge and prepares you for interviews that require SQL. Questions across the whole topic range, each with several answer options and one correct one.
 
-Free — 18 lessons — 1,111 enrollments — 41 reviews
+Free — 18 lessons — 1,123 enrollments — 41 reviews
 
 [Start free on Stepik ↗](https://stepik.org/a/280145/)
 
@@ -37,7 +37,7 @@ Free
 - **Level:** Beginner
 - **Language:** Russian
 - **Lessons:** 18
-- **Enrollments:** 1,111
+- **Enrollments:** 1,123
 
 ## About this course
 
@@ -95,7 +95,7 @@ Course facts
 - **Language:** Russian
 - **Lessons:** 18
 - **Modules:** 4
-- **Enrollments:** 1,111
+- **Enrollments:** 1,123
 - **Reviews:** 41
 - **Certificates issued:** 0
 - **Author:** Sergey Romanenko
@@ -105,7 +105,7 @@ Course facts
 
 Enrollment happens on Stepik. This site does not sell the course.
 
-SQL Interview is a beginner SQL course, published on Stepik by Sergey Romanenko, taught in Russian, 18 lessons, 1,111 enrollments, rated 4.6 out of 5 across 41 reviews and free to enroll.
+SQL Interview is a beginner SQL course, published on Stepik by Sergey Romanenko, taught in Russian, 18 lessons, 1,123 enrollments, rated 4.6 out of 5 across 41 reviews and free to enroll.
 
 ## More in SQL
 

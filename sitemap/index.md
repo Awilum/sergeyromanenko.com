@@ -15,11 +15,11 @@ robots: "index, follow"
 
 The complete structure of the site, shown as a tree of folders and pages. Every entry is a direct link, and the tree is generated from the same content the XML sitemap lists.
 
-102 internal pages
+103 internal pages
 
 31 external links
 
-Total: 133
+Total: 134
 
 How to use
 
@@ -118,6 +118,7 @@ For crawlers there is also the [XML sitemap](https://sergeyromanenko.com/sitemap
     - [From Da Nang to South and Back](https://sergeyromanenko.com/photography/from-danang-to-south-and-back/) — A photographic journey across Vietnam, covering 7,700 kilometers from Da Nang to the southernmost point of the country and back.
     - [People of Bangkok's Chinatown](https://sergeyromanenko.com/photography/people-of-bangkoks-chinatown/) — In 2025 I spent two months living in Bangkok and repeatedly explored Chinatown on foot - photographing street life, food culture, everyday characters, and the cats that appear to live comfortably among the neighborhood's activity. A personal travel journal of observation and return.
     - [People of Hoi An](https://sergeyromanenko.com/photography/people-of-hoi-an/) — A photographic study of people, rituals and everyday life in Hoi An.
+    - [People of Kuala Lumpur's Bukit Bintang](https://sergeyromanenko.com/photography/people-of-kuala-lumpurs-bukit-bintang/) — Spontaneous street portraits made around Bukit Bintang Crossing during a 20-day stay in Kuala Lumpur in December 2024.
     - [Photo Walk and Model Agencies](https://sergeyromanenko.com/photography/photo-walk-and-model-agencies/) — From 2016 through 2019, I organized creative photo shoots and founded and organized photo walks, bringing photographers and models together to create opportunities for practical experience, collaboration, and portfolio development - working directly with models on creative shoots and other photography projects, providing freelance photography coverage for Sigma Models' fashion shows and agency events, and working as a freelance model scout for Liberty Model Agency.
     - [Photographic recognition](https://sergeyromanenko.com/photography/recognitions/) — The photographic recognition archive
   - [Publications](https://sergeyromanenko.com/publications/) — Books, zines and journals

@@ -56,7 +56,7 @@ Stars
 
 Releases
 
-1,714
+1,724
 
 Release downloads
 

@@ -16,7 +16,7 @@ robots: "index, follow"
 Documentary work about people and the places they make their lives in. Shot on foot, over
 months rather than afternoons, and edited as sequences rather than single frames.
 
-4 projects · 15 photographs · Field notes
+5 projects · 15 photographs · Field notes
 
 - Photographic project
   ## [From Da Nang to South and Back](https://sergeyromanenko.com/photography/from-danang-to-south-and-back/)
@@ -30,6 +30,10 @@ months rather than afternoons, and edited as sequences rather than single frames
   ## [People of Hoi An](https://sergeyromanenko.com/photography/people-of-hoi-an/)
   2025
   Hoi An, Vietnam
+- Street and portrait photography
+  ## [People of Kuala Lumpur's Bukit Bintang](https://sergeyromanenko.com/photography/people-of-kuala-lumpurs-bukit-bintang/)
+  2024
+  Bukit Bintang, Kuala Lumpur, Malaysia
 - Documentary, fashion, and collaborative portrait photography
   ## [Photo Walk and Model Agencies](https://sergeyromanenko.com/photography/photo-walk-and-model-agencies/)
   2016
